@@ -217,3 +217,6 @@ Everyone taking part is expected to follow the [Code of Conduct](./CODE_OF_CONDU
 Concord is a stand-alone company. It was split from the Ballast idea set on 2026-09-16 because
 it shares no buyer, balance sheet or regulatory load with Ballast. See
 `../ballast/README.md` for the reasoning.
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
